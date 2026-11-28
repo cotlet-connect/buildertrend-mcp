@@ -122,6 +122,184 @@ python3 buildertrend_agent.py tools     # list Cotlet.dev tools
 python3 buildertrend_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in Buildertrend
+
+These are real jobs Buildertrend users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in Buildertrend account.
+
+### Leads and CRM
+
+#### How do I get new leads from HubSpot into Buildertrend with all the fields, not just name, phone and email?
+
+Yes. Buildertrend's HubSpot integration is switched on in Company Settings, and users report it carries only basic contact fields. With Cotlet, your agent reads each new HubSpot lead and creates a Buildertrend lead opportunity with every field you choose. Nothing is created until you say yes.
+
+Ask your agent: "Take today's new HubSpot leads and create a Buildertrend lead opportunity for each with name, phone, email, address and project type."
+
+As an API endpoint: Yes. Save the lead copy as an endpoint in Cotlet and call it every hour from n8n, Make or Zapier.
+
+#### How do I send leads from my website contact form straight into Buildertrend without iframes or retyping them?
+
+Yes. Buildertrend has no Zapier app and its API is in early access. With Cotlet, your agent reads the lead email from your form and adds it as a lead opportunity in your signed-in Buildertrend account. Nothing is created until you say yes.
+
+Ask your agent: "Read today's website form emails and add each person to Buildertrend as a lead opportunity with phone, address and what they asked for."
+
+As an API endpoint: Yes. Save the lead entry as an endpoint in Cotlet and call it from n8n, Make or Zapier whenever a form email arrives.
+
+#### How do I move my Buildertrend contacts, jobs and leads into HubSpot or another CRM?
+
+Yes. With Cotlet, your agent reads the contacts, jobs and lead opportunities in your signed-in Buildertrend account and adds them to HubSpot or another CRM, both signed in in your Cloud Browser. Nothing is added until you say yes.
+
+Ask your agent: "Read my Buildertrend contacts and lead opportunities and add each one to HubSpot with name, phone, email and job. Show me five first."
+
+As an API endpoint: Yes. Save the contact read as an endpoint in Cotlet and call it weekly from n8n, Make or Zapier.
+
+### Accounting and payroll
+
+#### How do I connect Buildertrend to QuickBooks Online so partial payments and bills do not end up as double entry?
+
+Partly. Buildertrend has its own two-way QuickBooks Online integration for jobs, clients, bills and invoices. With Cotlet, your agent reads Buildertrend and QuickBooks side by side and lists bills or payments entered twice. Nothing changes until you say yes.
+
+Ask your agent: "Compare this month's Buildertrend bills and payments with QuickBooks Online and list any that appear twice or only in one."
+
+As an API endpoint: Yes. Save the check as an endpoint in Cotlet and call it every Friday from n8n, Make or Zapier.
+
+#### How do I connect Buildertrend to Xero so cost codes map to the right products and services and job costing ties to my P&L?
+
+Partly. Buildertrend has its own Xero integration. With Cotlet, your agent reads your cost codes in Buildertrend and the products and services in Xero and lists the codes that map to the wrong item or to none. Nothing changes until you say yes.
+
+Ask your agent: "List my Buildertrend cost codes and the Xero product or service each one maps to, and flag codes with no match."
+
+#### Can AI check my Buildertrend job cost against QuickBooks every month and list what does not match?
+
+Yes. With Cotlet, your agent reads job cost in your signed-in Buildertrend account and the same job in QuickBooks Online, and lists the cost codes where the totals differ.
+
+Ask your agent: "Compare job cost by cost code in Buildertrend with QuickBooks for the Hill Street job and list every difference."
+
+As an API endpoint: Yes. Save the comparison as an endpoint in Cotlet and call it on the first of each month from n8n, Make or Zapier.
+
+#### Can AI read a vendor bill or invoice and enter it in Buildertrend with the right cost code?
+
+Partly. Buildertrend extracts data from bills and invoices with its built-in AI, inside the product only. With Cotlet, ChatGPT or Claude reads a bill from your inbox and enters it in your Buildertrend account with the cost code you approve. Nothing is saved until you say yes.
+
+Ask your agent: "Read this vendor invoice PDF and enter it as a bill in Buildertrend with the best cost code. Show me before saving."
+
+#### How do I get Buildertrend time clock hours into ADP or Gusto payroll without fixing entries by hand every pay period?
+
+Yes. Buildertrend lists Gusto as its only payroll integration. With Cotlet, your agent reads each person's Time Clock hours in Buildertrend and enters them in ADP or Gusto, signed in in the same Cloud Browser. Nothing changes until you say yes.
+
+Ask your agent: "Take this pay period's Buildertrend time clock hours per person and fill them into Gusto. Stop before submitting."
+
+As an API endpoint: Yes. Save the hours read as an endpoint in Cotlet that returns JSON per person, and pass it to payroll from n8n or Make.
+
+### Client updates and approvals
+
+#### Can AI write my weekly client update from the daily logs and photos in Buildertrend, and send it for me to approve?
+
+Partly. Buildertrend drafts Client Updates from logs and photos on its own, inside the product. With Cotlet, ChatGPT or Claude writes the update in your tone from the logs and photos of each job and sends it only after you approve. Nothing is sent until you say yes.
+
+Ask your agent: "Read this week's daily logs and photos for the Hill Street job and write a short client update for me to approve."
+
+As an API endpoint: Yes. Save the weekly read as an endpoint in Cotlet and call it every Friday from n8n, Make or Zapier to get the drafts.
+
+#### Can an AI agent chase clients whose change orders or selections have not been approved in Buildertrend?
+
+Yes. With Cotlet, your agent lists the change orders and selections in your Buildertrend account still waiting for the client and drafts a polite reminder for each. Nothing is sent until you say yes.
+
+Ask your agent: "List Buildertrend change orders and selections waiting for client approval for more than 5 days and draft a reminder for each client."
+
+As an API endpoint: Yes. Save the waiting list as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier.
+
+#### Does Buildertrend connect to Zapier or Make, and how do I trigger something when a change order is approved or a daily log is posted?
+
+Partly. Buildertrend has no Zapier or Make app and no webhooks a builder can turn on. With Cotlet, your agent checks for newly approved change orders and new daily logs in your Buildertrend account and tells you or starts the next step.
+
+Ask your agent: "Check Buildertrend for change orders approved today and daily logs posted today and list them with job and amount."
+
+As an API endpoint: Yes. Save the check as an endpoint in Cotlet and call it every hour from n8n, Make or Zapier to start your next step.
+
+### Daily work and bids
+
+#### Can AI turn the daily logs from all my active Buildertrend jobs into one end-of-day email?
+
+Yes. With Cotlet, your agent reads today's daily logs across your active jobs in Buildertrend and writes one summary by job. It sends the email only after you approve. Nothing is sent until you say yes.
+
+Ask your agent: "Read today's Buildertrend daily logs for all active jobs and write one end-of-day summary grouped by job."
+
+As an API endpoint: Yes. Save the daily read as an endpoint in Cotlet and call it at 5 pm from n8n, Make or Zapier to email the summary.
+
+#### Can an AI agent add tasks in Buildertrend from my field walk notes and photos?
+
+Yes. With Cotlet, your agent reads your walk notes, finds the to-dos and adds each as a task on the right job in your signed-in Buildertrend account. Nothing is created until you say yes.
+
+Ask your agent: "Read my walk notes for the Oak Street job and add each to-do as a Buildertrend task with a due date. Show me the list first."
+
+As an API endpoint: Yes. Save the task entry as an endpoint in Cotlet and call it from n8n, Make or a script when you send notes.
+
+#### Can an AI agent read the bid emails I get from subs and enter them in Buildertrend for me?
+
+Yes. With Cotlet, your agent reads the bid emails in your inbox, pulls out the trade, price and scope and enters each as a bid in your signed-in Buildertrend account. Nothing is saved until you say yes.
+
+Ask your agent: "Read this week's sub bid emails and enter each one in Buildertrend as a bid with trade, price and scope. Show me the list first."
+
+#### Can I connect Buildertrend to ChatGPT or Claude so it can answer questions about my jobs, budgets and schedules?
+
+Yes. Buildertrend has no official MCP server. With Cotlet, ChatGPT or Claude opens your signed-in Buildertrend account and answers from the screens: which jobs are behind, what a budget shows, what is on the schedule this week.
+
+Ask your agent: "Which of my Buildertrend jobs have schedule items overdue this week, and what is each budget showing?"
+
+As an API endpoint: Yes. Save a question you ask often as an endpoint in Cotlet and call it from n8n, Make or a script.
+
+### Reports and dashboards
+
+#### How do I get Buildertrend data into Power BI or Google Sheets for a dashboard, with no API access?
+
+Yes. Buildertrend's API is in early access with a waitlist. With Cotlet, your agent reads reports such as WIP and Budgeted vs Projected in your signed-in account and adds the rows to a Google Sheet that Power BI can read.
+
+Ask your agent: "Read my Buildertrend WIP report and add one row per job to my Google Sheet."
+
+As an API endpoint: Yes. Save the report read as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to refresh the sheet.
+
+#### How do I schedule a weekly export of a Buildertrend report so it lands in my inbox or a spreadsheet?
+
+Yes. Buildertrend reports are customisable but you run each one by hand. With Cotlet, your agent runs the report in your signed-in account and puts the result in a spreadsheet or an email draft.
+
+Ask your agent: "Run my Buildertrend Budgeted vs Projected report and give me the result as a CSV."
+
+As an API endpoint: Yes. Save the report run as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier to send it to your inbox.
+
+#### How do I export Buildertrend job cost to date by cost code to Excel for my monthly AIA G702/G703 draw?
+
+Yes. With Cotlet, your agent reads the job cost by cost code in your signed-in Buildertrend account and gives you a table or CSV to paste into your G702 and G703 draw. It does not fill the AIA forms itself.
+
+Ask your agent: "Read job cost to date by cost code for the Hill Street job in Buildertrend and give me a CSV."
+
+As an API endpoint: Yes. Save the job cost read as an endpoint in Cotlet and call it monthly from n8n, Make or Zapier.
+
+### Export and import
+
+#### How do I export everything from Buildertrend (jobs, files, contacts, cost catalog) before I cancel?
+
+Partly. Users report that Buildertrend support has no whole-account export, and a proposal's estimate worksheet downloads as CSV. With Cotlet, your agent goes job by job through your signed-in account and saves contacts, estimates and files to folders you keep.
+
+Ask your agent: "Go through every Buildertrend job and save its estimate CSV, contacts and files into one folder per job."
+
+#### How do I import an estimate from Google Sheets or Excel into Buildertrend?
+
+Partly. Buildertrend has its own import for estimates, with a limit of 500 lines. With Cotlet, your agent reads your sheet and enters the lines in the estimate in your signed-in account when you want to skip the file format. Nothing is saved until you say yes.
+
+Ask your agent: "Take the lines in this Google Sheet and add them to the Hill Street estimate in Buildertrend with cost code and price. Show me the first ten first."
+
+#### How do I import a project schedule from Excel into Buildertrend?
+
+Partly. Buildertrend's schedule import is limited to 500 items. With Cotlet, your agent reads your spreadsheet and adds each schedule item with its dates in your signed-in account. Nothing is created until you say yes.
+
+Ask your agent: "Read this Excel schedule and add each item to the Oak Street schedule in Buildertrend with start and end dates. Show me the list first."
+
+#### How do I bulk import cost codes and a cost catalog into Buildertrend?
+
+Partly. Buildertrend has its own import with limits of 500 cost codes and 5,000 catalog items. With Cotlet, your agent can add entries from your spreadsheet one by one, and checks the result against your list. Nothing is created until you say yes.
+
+Ask your agent: "Read this spreadsheet of cost codes and add each missing one to Buildertrend. Show me the list of missing codes first."
+
 ## Questions from Buildertrend builders
 **Does Buildertrend have an API?**
 
