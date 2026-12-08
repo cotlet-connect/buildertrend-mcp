@@ -156,7 +156,7 @@ As an API endpoint: Yes. Save the contact read as an endpoint in Cotlet and call
 
 #### How do I connect Buildertrend to QuickBooks Online so partial payments and bills do not end up as double entry?
 
-Partly. Buildertrend has its own two-way QuickBooks Online integration for jobs, clients, bills and invoices. With Cotlet, your agent reads Buildertrend and QuickBooks side by side and lists bills or payments entered twice. Nothing changes until you say yes.
+Yes. Buildertrend has its own two-way QuickBooks Online integration for jobs, clients, bills and invoices. With Cotlet, an automation in the cloud checks Buildertrend and QuickBooks side by side every day and voids the bills or payments entered twice. Nothing is voided until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Compare this month's Buildertrend bills and payments with QuickBooks Online and list any that appear twice or only in one."
 
@@ -164,7 +164,7 @@ As an API endpoint: Yes. Save the check as an endpoint in Cotlet and call it eve
 
 #### How do I connect Buildertrend to Xero so cost codes map to the right products and services and job costing ties to my P&L?
 
-Partly. Buildertrend has its own Xero integration. With Cotlet, your agent reads your cost codes in Buildertrend and the products and services in Xero and lists the codes that map to the wrong item or to none. Nothing changes until you say yes.
+Yes. Buildertrend has its own Xero integration. With Cotlet, your agent compares your cost codes in Buildertrend with the products and services in Xero and fixes the codes that map to the wrong item or to none. Nothing is changed until you say yes. Then it does the whole list itself.
 
 Ask your agent: "List my Buildertrend cost codes and the Xero product or service each one maps to, and flag codes with no match."
 
@@ -178,7 +178,7 @@ As an API endpoint: Yes. Save the comparison as an endpoint in Cotlet and call i
 
 #### Can AI read a vendor bill or invoice and enter it in Buildertrend with the right cost code?
 
-Partly. Buildertrend extracts data from bills and invoices with its built-in AI, inside the product only. With Cotlet, ChatGPT or Claude reads a bill from your inbox and enters it in your Buildertrend account with the cost code you approve. Nothing is saved until you say yes.
+Yes. Buildertrend extracts data from bills and invoices with its built-in AI, inside the product only. With Cotlet, ChatGPT or Claude reads a bill from your inbox and enters it in your Buildertrend account with the cost code you set. Nothing is saved until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Read this vendor invoice PDF and enter it as a bill in Buildertrend with the best cost code. Show me before saving."
 
@@ -194,7 +194,7 @@ As an API endpoint: Yes. Save the hours read as an endpoint in Cotlet that retur
 
 #### Can AI write my weekly client update from the daily logs and photos in Buildertrend, and send it for me to approve?
 
-Partly. Buildertrend drafts Client Updates from logs and photos on its own, inside the product. With Cotlet, ChatGPT or Claude writes the update in your tone from the logs and photos of each job and sends it only after you approve. Nothing is sent until you say yes.
+Yes. Buildertrend drafts Client Updates from logs and photos on its own, inside the product. With Cotlet, an automation writes the weekly update in your tone from each job's logs and photos and sends it every week. Nothing is sent until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Read this week's daily logs and photos for the Hill Street job and write a short client update for me to approve."
 
@@ -284,19 +284,19 @@ Ask your agent: "Go through every Buildertrend job and save its estimate CSV, co
 
 #### How do I import an estimate from Google Sheets or Excel into Buildertrend?
 
-Partly. Buildertrend has its own import for estimates, with a limit of 500 lines. With Cotlet, your agent reads your sheet and enters the lines in the estimate in your signed-in account when you want to skip the file format. Nothing is saved until you say yes.
+Yes. Buildertrend has its own import for estimates, with a limit of 500 lines. With Cotlet, your agent reads your sheet and enters every line in the estimate in your signed-in account, so the limit does not apply. Nothing is saved until you say yes. Then it enters the whole estimate itself.
 
 Ask your agent: "Take the lines in this Google Sheet and add them to the Hill Street estimate in Buildertrend with cost code and price. Show me the first ten first."
 
 #### How do I import a project schedule from Excel into Buildertrend?
 
-Partly. Buildertrend's schedule import is limited to 500 items. With Cotlet, your agent reads your spreadsheet and adds each schedule item with its dates in your signed-in account. Nothing is created until you say yes.
+Yes. Buildertrend's schedule import is limited to 500 items. With Cotlet, your agent reads your spreadsheet and adds each schedule item with its dates in your signed-in account, however many there are. Nothing is created until you say yes. Then it adds the whole schedule itself.
 
 Ask your agent: "Read this Excel schedule and add each item to the Oak Street schedule in Buildertrend with start and end dates. Show me the list first."
 
 #### How do I bulk import cost codes and a cost catalog into Buildertrend?
 
-Partly. Buildertrend has its own import with limits of 500 cost codes and 5,000 catalog items. With Cotlet, your agent can add entries from your spreadsheet one by one, and checks the result against your list. Nothing is created until you say yes.
+Yes. Buildertrend has its own import with limits of 500 cost codes and 5,000 catalog items. With Cotlet, your agent adds every entry from your spreadsheet in your signed-in account and checks the result against your list. Nothing is created until you say yes. Then it adds the whole list itself.
 
 Ask your agent: "Read this spreadsheet of cost codes and add each missing one to Buildertrend. Show me the list of missing codes first."
 
