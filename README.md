@@ -210,7 +210,7 @@ As an API endpoint: Yes. Save the waiting list as an endpoint in Cotlet and call
 
 #### Does Buildertrend connect to Zapier or Make, and how do I trigger something when a change order is approved or a daily log is posted?
 
-Partly. Buildertrend has no Zapier or Make app and no webhooks a builder can turn on. With Cotlet, your agent checks for newly approved change orders and new daily logs in your Buildertrend account and tells you or starts the next step.
+Yes. Buildertrend has no Zapier or Make app and no webhooks a builder can turn on. With Cotlet, an automation in the cloud checks your signed-in Buildertrend account every 15 minutes for newly approved change orders and new daily logs, and tells you or starts the next step. It is not instant.
 
 Ask your agent: "Check Buildertrend for change orders approved today and daily logs posted today and list them with job and amount."
 
@@ -278,7 +278,7 @@ As an API endpoint: Yes. Save the job cost read as an endpoint in Cotlet and cal
 
 #### How do I export everything from Buildertrend (jobs, files, contacts, cost catalog) before I cancel?
 
-Partly. Users report that Buildertrend support has no whole-account export, and a proposal's estimate worksheet downloads as CSV. With Cotlet, your agent goes job by job through your signed-in account and saves contacts, estimates and files to folders you keep.
+Partly. Users report that Buildertrend support has no whole-account export, and a proposal's estimate worksheet downloads as CSV. With Cotlet, your agent goes job by job through your signed-in account and saves contacts, estimates and files to folders you keep. Anything the app shows no way to view or download stays behind.
 
 Ask your agent: "Go through every Buildertrend job and save its estimate CSV, contacts and files into one folder per job."
 
